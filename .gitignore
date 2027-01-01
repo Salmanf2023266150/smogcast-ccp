@@ -1,0 +1,8 @@
+bin/
+data/
+tools/
+**/results/verify/
+**/results/ref/
+__pycache__/
+*.bin
+~$*
