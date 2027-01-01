@@ -1,0 +1,4 @@
+PASS reference tier=S member=1 hours=48: max|dC|=1.35e-12 ug/m3, stats rel err=2.7e-14, threshold flips=0, top-20 cells identical=True
+PASS reference tier=M member=0 hours=48: max|dC|=1.24e-11 ug/m3, stats rel err=9.4e-14, threshold flips=0, top-20 cells identical=True
+PASS reference tier=L member=0 hours=1: max|dC|=1.82e-12 ug/m3, stats rel err=9.4e-15, threshold flips=0, top-20 cells identical=True
+PASS reference tier=XL member=0 hours=1: max|dC|=3.47e-12 ug/m3, stats rel err=1.5e-14, threshold flips=0, top-20 cells identical=True
