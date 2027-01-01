@@ -1,0 +1,3 @@
+NVRTC 12.9: return code 0
+nvrtc: warning: Architectures prior to '<compute/sm>_75' are deprecated and may be removed in a future release
+PASS: PTX has 5 kernels, 0 fused multiply-adds
